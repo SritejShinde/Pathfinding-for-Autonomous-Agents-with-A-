@@ -1,2 +1,2 @@
 # AI-project
-path finding in games using A* algo
+Pathfinding for Autonomous Agents with A*
